@@ -54,12 +54,21 @@ flowchart LR
 
 ## `GET /activity`
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ashifkkt&theme=github-compact&hide_border=true&area=true" alt="Contribution activity graph" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ashifkkt&theme=react-dark&hide_border=true&area=true&height=450" alt="Contribution activity graph" width="100%" />
 
-<p>
-  <img height="160" src="https://streak-stats.demolab.com?user=ashifkkt&theme=transparent&hide_border=true" alt="GitHub streak" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashifkkt&layout=compact&theme=transparent&hide_border=true" alt="Top languages" />
+<img src="https://streak-stats.demolab.com?user=ashifkkt&theme=react&hide_border=true" alt="GitHub streak" width="100%" />
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ashifkkt&show_icons=true&include_all_commits=true&theme=react&hide_border=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashifkkt&layout=compact&theme=react&hide_border=true" alt="Top languages" />
 </p>
+
+## `GET /snake`
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ashifkkt/ashifkkt/output/github-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/ashifkkt/ashifkkt/output/github-snake.svg" alt="Snake eating my contribution graph" width="100%" />
+</picture>
 
 ## `POST /contact`
 
