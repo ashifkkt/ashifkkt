@@ -1,62 +1,73 @@
-<!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:22c55e&height=130&section=header&text=Mohamed%20Ashif&fontSize=44&fontColor=ffffff&fontAlign=50&fontAlignY=35" />
+# `GET /ashifkkt`
 
-<p align="center">
-  <b>Full-Stack JavaScript • React • Node.js</b>
+```http
+HTTP/1.1 200 OK
+Content-Type: application/json
+X-Powered-By: JavaScript
+```
+
+```json
+{
+  "name": "Mohamed Ashif",
+  "role": "Full-Stack JavaScript Developer",
+  "frontend": ["React", "Next.js", "Vite", "Tailwind CSS"],
+  "state": ["Redux Toolkit", "TanStack Query"],
+  "backend": ["Node.js", "Express", "REST"],
+  "focus": ["clean architecture", "developer experience", "production readiness"]
+}
+```
+
+## `GET /architecture`
+
+How I like to put an app together:
+
+```mermaid
+flowchart LR
+    A["🖥️ UI<br/>React · Next.js · Tailwind"] --> B["🧠 State<br/>Redux Toolkit · TanStack Query"]
+    B -->|REST / WebSocket| C["⚙️ API<br/>Node.js · Express"]
+    C --> D["🔐 Guards<br/>JWT · Rate limits · Zod"]
+    D --> E["⚡ Performance<br/>Caching"]
+```
+
+## `GET /projects`
+
+| Project | What's inside | Highlights |
+| :-- | :-- | :-- |
+| 🚚 **Vanforces Admin Portal** | Analytics dashboard with filters and export | `Server Actions` `Google Maps` `WebSocket` |
+| 🛡️ **Kaser Admin** | Role-based admin panel | `RBAC` `Protected Routes` `Virtualized Tables` `Redux` |
+| 🧱 **Node API Starter** | Backend boilerplate | `Express` `JWT` `Zod` `Rate Limits` `Tests` |
+| 🌐 **Almawasil** | Real-time web app | `Next.js` `Tailwind` `React PDF` `WebSocket` |
+
+## `GET /toolbox`
+
+<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,redux,tailwind,vite,nodejs,express,vitest,jest,playwright&perline=6" alt="Tech stack" />
+
+<details>
+<summary><b>Quality tooling</b></summary>
+<br />
+
+- **Lint and format:** ESLint, Prettier
+- **Commit hygiene:** Husky, Commitlint
+- **Testing:** Vitest, Jest, Playwright
+
+</details>
+
+## `GET /activity`
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ashifkkt&theme=github-compact&hide_border=true&area=true" alt="Contribution activity graph" width="100%" />
+
+<p>
+  <img height="160" src="https://streak-stats.demolab.com?user=ashifkkt&theme=transparent&hide_border=true" alt="GitHub streak" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashifkkt&layout=compact&theme=transparent&hide_border=true" alt="Top languages" />
 </p>
 
-<p align="center">
-  <img
-    src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=16&pause=1200&center=true&vCenter=true&width=540&lines=React+%7C+Next.js+%7C+Vite;Node.js+%7C+Express+%7C+REST;TypeScript+%7C+Redux+Toolkit+%7C+TanStack+Query;Clean+UI.+Scalable+APIs.+Solid+DX."
-    alt="typing"
-  />
-</p>
+## `POST /contact`
 
----
+[![Email](https://img.shields.io/badge/Email-ashifkkt1010@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ashifkkt1010@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ashif--kkt-0A66C2?style=for-the-badge)](https://linkedin.com/in/ashif-kkt)
+[![GitHub](https://img.shields.io/badge/GitHub-ashifkkt-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ashifkkt)
 
-### About
-I build **responsive React UIs** and **performant Node.js APIs** with a focus on DX, clean architecture, and production readiness.
-
-- Frontend: React, Next.js, Vite, Tailwind CSS, Redux Toolkit, TanStack Query  
-- Backend: Node.js, Express, REST, Auth/JWT, Rate-limiting, Caching  
-- Tooling: TypeScript, ESLint/Prettier, Husky/Commitlint, Vitest/Jest, Playwright
-
----
-
-### Tech (JS-only)
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,redux,reactquery,tailwind,vite,nodejs,express,eslint,prettier,vitest,jest,playwright&perline=8" />
-</p>
-
----
-
-### Featured Work
-- **Vanforces Admin Portal** — analytics, filters, export, server actions, Google Maps,WebSocket  
-- **Kaser Admin** — RBAC, protected routes, virtualized data table using Redux 
-- **Node API Starter** — Express, JWT, zod validation, rate limits, tests
-- **Almawasil** — Next js,Tailwind,React pdf,Websocket 
-
-
-
-### Stats
-<p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=ashifkkt&show_icons=true&hide_title=true&theme=transparent" />
-  <img height="150" src="https://github-readme-streak-stats.herokuapp.com?user=ashifkkt&theme=transparent" />
-</p>
-<p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashifkkt&layout=compact&theme=transparent" />
-</p>
-
----
-
-### Contact
-- Email: **ashifkkt1010@gmail.com**  
-- LinkedIn: [ashif-kkt](https://linkedin.com/in/ashif-kkt)  
-- GitHub: [@ashifkkt](https://github.com/ashifkkt)
-
-<!-- Optional: Contribution snake (enable via GitHub Action then uncomment)
-![snake gif](https://github.com/ashifkkt/ashifkkt/blob/output/github-contribution-grid-snake.svg)
--->
-
-<!-- Footer Wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22c55e,100:0ea5e9&height=90&section=footer" />
+```js
+// Response time: usually fast ⚡
+res.status(201).json({ message: "Let's build something together." });
+```
